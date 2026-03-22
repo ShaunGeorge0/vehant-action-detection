@@ -1,0 +1,23 @@
+# Folders
+dataset/
+processed/
+new_dataset/
+abc/
+abc39/
+abcde/
+mmaction2/
+MyProject_fixed 2/
+__pycache__/
+.vs/
+output/
+
+# Large/generated files
+*.pth
+*.pt
+*.zip
+*.csv
+*.txt
+4543.txt
+
+# Keep requirements.txt
+!requirements.txt
